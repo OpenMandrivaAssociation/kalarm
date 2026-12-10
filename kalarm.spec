@@ -5,7 +5,7 @@
 
 Summary:	KDE personal alarm message, command and email scheduler
 Name:		kalarm
-Version:	26.08.3
+Version:	26.12.0
 Release:	%{?git:0.%{git}.}1
 # cmake configs still contain a dead KPim6Mime fallback
 %global __requires_exclude cmake\\(KPim6Mime\\)|cmake\\(kpim6mime\\)
@@ -45,7 +45,6 @@ BuildRequires:	cmake(KPim6Akonadi)
 BuildRequires:	cmake(KPim6AkonadiContactCore)
 BuildRequires:	cmake(KPim6AkonadiMime)
 BuildRequires:	cmake(KF6CalendarCore)
-BuildRequires:	cmake(KPim6CalendarUtils)
 BuildRequires:  cmake(KPim6IdentityManagementWidgets)
 BuildRequires:  cmake(KF6Mime)
 BuildRequires:  cmake(KPim6AkonadiContactWidgets)
@@ -63,7 +62,6 @@ BuildRequires:	cmake(KPim6TextEdit)
 BuildRequires:	cmake(KF6GlobalAccel)
 BuildRequires:	cmake(KF6TextWidgets)
 BuildRequires:	cmake(KF6StatusNotifierItem)
-BuildRequires:	cmake(KPim6CalendarUtils)
 BuildRequires:	xsltproc
 BuildRequires:	sasl-devel
 BuildRequires:	boost-devel
